@@ -1,0 +1,100 @@
+/* Estilos Base (Escritorio primero) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f2f2ef;
+  position: sticky; /* Para que se quede arriba al bajar */
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  color: #2ecc71;
+  font-size: 22px;
+}
+
+.logo {
+  font-weight: 700; /* Un poco más de peso */
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.login {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.login:hover {
+  color: #27ae60;
+}
+
+.register {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* Evita que el texto se rompa en dos líneas */
+}
+
+.register:hover {
+  background: #1e8449;
+  transform: translateY(-1px);
+}
+
+/* --- RESPONSIVIDAD (Celulares y Tablets) --- */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 20px; /* Reducimos espacio a los lados en móvil */
+  }
+
+  .logo {
+    font-size: 1.2rem; /* Logo un poco más pequeño en móvil */
+  }
+
+  .navbar-right {
+    gap: 15px; /* Menos espacio entre botones */
+  }
+
+  .login {
+    font-size: 0.9rem; /* Texto de login más pequeño */
+  }
+
+  .register {
+    padding: 8px 16px; /* Botón más compacto */
+    font-size: 0.85rem;
+  }
+}
+
+/* Para teléfonos muy pequeños (iPhone SE, etc.) */
+@media (max-width: 400px) {
+  .navbar-right {
+    gap: 10px;
+  }
+  
+  .login {
+    display: none; /* Opcional: oculta "Iniciar Sesión" en pantallas mini para dejar solo el registro */
+  }
+}

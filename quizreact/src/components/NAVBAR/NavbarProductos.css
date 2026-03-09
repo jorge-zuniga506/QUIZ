@@ -1,0 +1,117 @@
+/* Estilos Base */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: #f2f2ef;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.nav-icon-green {
+  color: #27ae60; /* El verde esmeralda de la imagen */
+  font-size: 24px;
+}
+
+.logo {
+  font-weight: 800;
+  color: #2c3e50;
+  font-size: 1.6rem;
+  margin: 0;
+  cursor: pointer;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Menú de navegación */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #27ae60;
+}
+
+/* Contenedor del Carrito */
+.cart-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.cart-container:hover {
+  transform: scale(1.05);
+}
+
+.icon {
+  color: #27ae60;
+  font-size: 20px;
+}
+
+.cart-text {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+/* --- RESPONSIVIDAD --- */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .navbar-right {
+    gap: 20px;
+  }
+
+  .navbar-menu {
+    gap: 15px;
+  }
+
+  .nav-item {
+    font-size: 0.9rem;
+  }
+
+  .cart-text {
+    display: none; /* En móvil solo dejamos el icono para ahorrar espacio */
+  }
+
+  .cart-container {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+  
+  .navbar-menu {
+    gap: 10px;
+  }
+}

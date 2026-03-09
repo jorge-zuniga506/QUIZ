@@ -1,0 +1,95 @@
+.navbar-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f2f2ef; /* Mismo fondo que el inicio */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-green {
+  color: #2ecc71;
+  font-size: 22px;
+}
+
+.logo {
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.back-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.3s;
+}
+
+.back-link:hover {
+  color: #27ae60;
+}
+
+.active {
+  color: #27ae60;
+  border-bottom: 2px solid #27ae60;
+}
+
+.owner-badge {
+  background: #ffffff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #e0e0e0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.mini-icon {
+  font-size: 12px;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .navbar-carrito {
+    padding: 12px 20px;
+  }
+  
+  .owner-badge {
+    display: none; /* Ocultar en móvil para espacio */
+  }
+
+  .nav-item {
+    font-size: 0.85rem;
+  }
+}

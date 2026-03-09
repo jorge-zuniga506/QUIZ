@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@test.com",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "7ab9",
+      "name": "Jorge ",
+      "email": "jzunigafwdcostarica@gmail.com",
+      "password": "1234",
+      "role": "cliente"
+    },
+    {
+      "id": "7076",
+      "name": "JJJ",
+      "email": "J@eee.com",
+      "password": "1234",
+      "role": "cliente"
+    },
+    {
+      "id": "86f8",
+      "name": "Kelita Luna ",
+      "email": "keymay529@gmail.com",
+      "password": "1234",
+      "role": "cliente"
+    },
+    {
+      "id": "a450",
+      "name": "Profe ",
+      "email": "p@gmail.com",
+      "password": "1234",
+      "role": "cliente"
+    },
+    {
+      "id": "2bb4",
+      "name": "J",
+      "email": "jk@gmail.com",
+      "password": "1234",
+      "role": "cliente"
+    }
+  ],
+  "productos": [
+    {
+      "nombre": "Pescadooooo",
+      "precio": "200",
+      "cat": "Mar",
+      "img": "https://supermxmcr.vtexassets.com/arquivos/ids/914555/96232_01.jpg?v=638809848440200000",
+      "id": "2b76"
+    },
+    {
+      "nombre": "Polla ",
+      "precio": "5",
+      "cat": "Comida",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjK13jZBxHTKqH6p_ON-zPD2DIMOr-gzIMBw&s",
+      "id": "7dcd"
+    }
+  ],
+  "carrito": []
+}

@@ -1,0 +1,153 @@
+.catalogo-variedad {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+.catalogo-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.text-green { color: #27ae60; }
+
+/* Aviso Flotante (Toast) */
+.toast-carrito {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  background: #27ae60;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: slideIn 0.4s ease-out;
+}
+
+.btn-ir {
+  color: white;
+  text-decoration: underline;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Grid */
+.productos-grid-extenso {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card-variedad {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card-variedad:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.card-img-container {
+  position: relative;
+  height: 200px;
+}
+
+.card-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tag-cat {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  z-index: 5;
+}
+
+/* Colores de etiquetas */
+.tag-cat.frutas { background: #4caf50; }
+.tag-cat.verduras { background: #8bc34a; }
+.tag-cat.carnes { background: #e91e63; }
+.tag-cat.lacteos { background: #2196f3; }
+.tag-cat.abarrotes { background: #ff9800; }
+.tag-cat.limpieza { background: #9c27b0; }
+.tag-cat.bodega { background: #795548; }
+
+.card-body { padding: 15px; }
+.card-title { font-size: 1rem; color: #333; margin: 0 0 10px 0; font-weight: 600; }
+.card-footer-row { display: flex; justify-content: space-between; align-items: center; }
+.price { font-weight: 800; font-size: 1.2rem; color: #2c3e50; }
+
+.add-btn-mini {
+  background: #27ae60;
+  color: white;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.add-btn-mini:hover { background: #219150; transform: scale(1.1); }
+
+@media (max-width: 600px) {
+  .productos-grid-extenso {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+/* Toast / Aviso flotante */
+.toast-carrito {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #27ae60;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: slideIn 0.4s ease-out;
+}
+.btn-ir { color: white; text-decoration: underline; font-weight: bold; margin-top: 5px; }
+@keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+/* Grid y Cards */
+.productos-grid-extenso { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 25px; }
+.card-variedad { background: #fff; border-radius: 15px; border: 1px solid #eee; overflow: hidden; transition: 0.3s; }
+.card-img-container { position: relative; height: 180px; }
+.card-img-container img { width: 100%; height: 100%; object-fit: cover; }
+.tag-cat { position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 6px; font-size: 0.7rem; color: white; text-transform: uppercase; }
+.tag-cat.frutas { background: #4caf50; }
+/* ... otros colores de etiquetas ... */
+.card-body { padding: 15px; }
+.price { font-weight: 800; font-size: 1.2rem; }
+.add-btn-mini { background: #27ae60; color: white; border: none; width: 35px; height: 35px; border-radius: 10px; cursor: pointer; font-size: 1.4rem; }

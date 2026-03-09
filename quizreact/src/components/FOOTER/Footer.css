@@ -1,0 +1,61 @@
+.freshmart-footer {
+  background-color: #0b1c11; /* Verde muy oscuro casi negro como la imagen */
+  padding: 30px 40px;
+  color: #ffffff;
+  border-top: 1px solid #1a2e1f;
+}
+
+.freshmart-footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.freshmart-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.freshmart-footer-icon {
+  color: #2ecc71; /* El verde brillante del carrito */
+  font-size: 24px;
+}
+
+.freshmart-brand-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.freshmart-info-section {
+  text-align: right; /* Alinea el texto a la derecha */
+}
+
+.owner-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #2ecc71; /* Ponemos el nombre del dueño en verde para que resalte */
+  margin-bottom: 5px;
+}
+
+.copyright-text {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #8c9096; /* Gris suave como en la imagen */
+}
+
+/* Responsivo para móviles */
+@media (max-width: 768px) {
+  .freshmart-footer-container {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .freshmart-info-section {
+    text-align: center;
+  }
+}
